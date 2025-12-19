@@ -9,6 +9,10 @@ app_file: app.py
 pinned: false
 ---
 
+
+<img width="641" height="133" alt="Screenshot 2025-12-19 at 3 08 31 PM" src="https://github.com/user-attachments/assets/9e545985-ab51-4685-b778-de620f5359fa" />
+
+
 # Telugu Byte-Pair Encoding (BPE) Tokenizer — From Scratch
 
 This repository contains a fully functional Byte-Pair Encoding (BPE) tokenizer implemented from first principles for Telugu (and mixed Telugu–English) text.
